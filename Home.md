@@ -16,3 +16,4 @@ http://golang-examples.tumblr.com/post/47426518779/parse-html
 
 http://grokbase.com/t/gg/golang-nuts/14186q8g1s/go-nuts-go-net-html-parsing-html-tags-and-getting-text
 
+http://stackoverflow.com/questions/32635943/get-text-from-div-without-child-elements
